@@ -41,7 +41,7 @@
   <text x="28" y="64" class="kpi-value">244 hrs 24 mins</text>
 
   <text x="300" y="38" class="kpi-title">COMMITS (7D / 1Y)</text>
-  <text x="300" y="64" class="kpi-value mono">9 / 93</text>
+  <text x="300" y="64" class="kpi-value mono">6 / 93</text>
 
   <text x="560" y="38" class="kpi-title">PRIMARY IDE</text>
   <text x="560" y="64" class="kpi-value">Rider</text>
@@ -51,25 +51,20 @@
 
   <text x="28" y="114" class="kpi-title">PROJECTS (7D)</text>
   <text x="28" y="140" class="label" font-size="13">BifyLang</text>
-  <text x="338" y="140" text-anchor="end" class="mono muted" font-size="12">16 hrs 56 mins</text>
-  <text x="392" y="140" text-anchor="end" class="mono label" font-size="12">97.5%</text>
+  <text x="338" y="140" text-anchor="end" class="mono muted" font-size="12">12 hrs 23 mins</text>
+  <text x="392" y="140" text-anchor="end" class="mono label" font-size="12">100.0%</text>
   <rect x="28" y="146" width="364" height="2" rx="1" class="track" />
-  <rect x="28" y="146" width="355.0" height="2" rx="1" class="accent" />
-  <text x="28" y="166" class="label" font-size="13">peaceful-fermi</text>
-  <text x="338" y="166" text-anchor="end" class="mono muted" font-size="12">25 mins</text>
-  <text x="392" y="166" text-anchor="end" class="mono label" font-size="12">2.5%</text>
-  <rect x="28" y="172" width="364" height="2" rx="1" class="track" />
-  <rect x="28" y="172" width="9.0" height="2" rx="1" class="accent" />
+  <rect x="28" y="146" width="364.0" height="2" rx="1" class="accent" />
 
   <text x="448" y="114" class="kpi-title">EDITORS (7D)</text>
   <text x="448" y="140" class="label" font-size="13">Rider</text>
-  <text x="718" y="140" text-anchor="end" class="mono muted" font-size="12">17 hrs 2 mins</text>
-  <text x="772" y="140" text-anchor="end" class="mono label" font-size="12">98.1%</text>
+  <text x="718" y="140" text-anchor="end" class="mono muted" font-size="12">12 hrs 3 mins</text>
+  <text x="772" y="140" text-anchor="end" class="mono label" font-size="12">97.3%</text>
   <rect x="448" y="146" width="324" height="2" rx="1" class="track" />
-  <rect x="448" y="146" width="317.7" height="2" rx="1" class="accent" />
+  <rect x="448" y="146" width="315.2" height="2" rx="1" class="accent" />
   <text x="448" y="166" class="label" font-size="13">Antigravity</text>
   <text x="718" y="166" text-anchor="end" class="mono muted" font-size="12">20 mins</text>
-  <text x="772" y="166" text-anchor="end" class="mono label" font-size="12">1.9%</text>
+  <text x="772" y="166" text-anchor="end" class="mono label" font-size="12">2.7%</text>
   <rect x="448" y="172" width="324" height="2" rx="1" class="track" />
-  <rect x="448" y="172" width="6.3" height="2" rx="1" class="accent" />
+  <rect x="448" y="172" width="8.8" height="2" rx="1" class="accent" />
 </svg>
