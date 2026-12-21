@@ -51,30 +51,30 @@
 
   <text x="28" y="114" class="kpi-title">PROJECTS (7D)</text>
   <text x="28" y="140" class="label" font-size="13">BifyLang</text>
-  <text x="338" y="140" text-anchor="end" class="mono muted" font-size="12">13 hrs 22 mins</text>
-  <text x="392" y="140" text-anchor="end" class="mono label" font-size="12">99.0%</text>
+  <text x="338" y="140" text-anchor="end" class="mono muted" font-size="12">8 hrs 58 mins</text>
+  <text x="392" y="140" text-anchor="end" class="mono label" font-size="12">98.6%</text>
   <rect x="28" y="146" width="364" height="2" rx="1" class="track" />
-  <rect x="28" y="146" width="360.5" height="2" rx="1" class="accent" />
+  <rect x="28" y="146" width="358.8" height="2" rx="1" class="accent" />
   <text x="28" y="166" class="label" font-size="13">Round-Display</text>
   <text x="338" y="166" text-anchor="end" class="mono muted" font-size="12">7 mins</text>
-  <text x="392" y="166" text-anchor="end" class="mono label" font-size="12">1.0%</text>
+  <text x="392" y="166" text-anchor="end" class="mono label" font-size="12">1.4%</text>
   <rect x="28" y="172" width="364" height="2" rx="1" class="track" />
-  <rect x="28" y="172" width="3.5" height="2" rx="1" class="accent" />
+  <rect x="28" y="172" width="5.2" height="2" rx="1" class="accent" />
 
   <text x="448" y="114" class="kpi-title">EDITORS (7D)</text>
   <text x="448" y="140" class="label" font-size="13">Rider</text>
-  <text x="718" y="140" text-anchor="end" class="mono muted" font-size="12">13 hrs 22 mins</text>
-  <text x="772" y="140" text-anchor="end" class="mono label" font-size="12">99.0%</text>
+  <text x="718" y="140" text-anchor="end" class="mono muted" font-size="12">8 hrs 58 mins</text>
+  <text x="772" y="140" text-anchor="end" class="mono label" font-size="12">98.6%</text>
   <rect x="448" y="146" width="324" height="2" rx="1" class="track" />
-  <rect x="448" y="146" width="320.9" height="2" rx="1" class="accent" />
+  <rect x="448" y="146" width="319.4" height="2" rx="1" class="accent" />
   <text x="448" y="166" class="label" font-size="13">Antigravity</text>
   <text x="718" y="166" text-anchor="end" class="mono muted" font-size="12">4 mins</text>
-  <text x="772" y="166" text-anchor="end" class="mono label" font-size="12">0.5%</text>
+  <text x="772" y="166" text-anchor="end" class="mono label" font-size="12">0.8%</text>
   <rect x="448" y="172" width="324" height="2" rx="1" class="track" />
-  <rect x="448" y="172" width="2.0" height="2" rx="1" class="accent" />
+  <rect x="448" y="172" width="2.5" height="2" rx="1" class="accent" />
   <text x="448" y="192" class="label" font-size="13">WebStorm</text>
   <text x="718" y="192" text-anchor="end" class="mono muted" font-size="12">3 mins</text>
-  <text x="772" y="192" text-anchor="end" class="mono label" font-size="12">0.4%</text>
+  <text x="772" y="192" text-anchor="end" class="mono label" font-size="12">0.7%</text>
   <rect x="448" y="198" width="324" height="2" rx="1" class="track" />
-  <rect x="448" y="198" width="2.0" height="2" rx="1" class="accent" />
+  <rect x="448" y="198" width="2.1" height="2" rx="1" class="accent" />
 </svg>
